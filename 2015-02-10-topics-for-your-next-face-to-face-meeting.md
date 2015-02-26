@@ -4,7 +4,7 @@
 - rules - working asynchronous, high to low bandwidth communication and its persistence
 keeping a flat hierarchy - understanding that all we do is meaningful, has good intentions (even if more or less good communicated), that rolls have their place but should NOT be rigid restrictions
 
-Nevyn's CocoaHeads Talk: Remote Works
+### Nevyn's CocoaHeads Talk: Remote Works
 
 Viedo:
 https://vimeo.com/album/3247662/video/118805668
