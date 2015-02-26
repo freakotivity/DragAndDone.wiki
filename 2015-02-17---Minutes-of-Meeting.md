@@ -1,4 +1,4 @@
-# Minutes of meeting
+## Minutes of meeting
 
 ### Statistics-View
 - tree segmented circles
