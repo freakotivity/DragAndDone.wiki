@@ -15,4 +15,4 @@ We should integrate as much as possible!
 
 - Physical and Motor: Switch Control
 - Vision: VoiceOver
-- Mental Illness/Dissorder out of the box voiceOver / if user not preset it in the settings
+- Mental Illness/Dissorder: Out of the box voiceOver / if user not preset it in the settings
