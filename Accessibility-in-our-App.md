@@ -1,6 +1,6 @@
-Important words:
-semantic |sɪˈmantɪk|
-adjective
+Important words: --
+semantic |sɪˈmantɪk| --
+adjective --
 relating to meaning in language or logic.
 
 ### Recources
